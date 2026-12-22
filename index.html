@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100E">
+  <title>Solaris Fest | Afrobeats, Art &amp; Culture Festival</title>
+  <meta name="description" content="Three nights of Afrobeats, alté, electronic collectives, and architectural light installations across Lagos Beachfront and London Drumsheds, Dec 18 to 20.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="./assets/solaris-hero.webp" fetchpriority="high">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <a href="#hero" class="brand" aria-label="Solaris Fest home">SOLARIS FEST</a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#lineup">Lineup</a>
+      <a href="#timetable">Timetable</a>
+      <a href="#passes">Passes</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="edition-switch" role="radiogroup" aria-label="Select festival edition">
+        <label class="ed-pill"><input type="radio" name="edition" value="lagos" checked><span>Lagos ₦</span></label>
+        <label class="ed-pill"><input type="radio" name="edition" value="london"><span>London £</span></label>
+      </div>
+
+      <button type="button" class="schedule-btn" id="open-schedule" aria-label="Open saved festival schedule">
+        <span><span class="hide-sm">My </span>Schedule</span>
+        <span class="sched-count tabular-val" data-sched-count>0</span>
+      </button>
+
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#lineup">Lineup</a>
+      <a href="#timetable">Timetable</a>
+      <a href="#passes">Passes</a>
+    </nav>
+    <div class="mobile-ed-row" role="radiogroup" aria-label="Mobile festival edition">
+      <label class="ed-pill"><input type="radio" name="edition-mobile" value="lagos" checked><span>Lagos ₦</span></label>
+      <label class="ed-pill"><input type="radio" name="edition-mobile" value="london"><span>London £</span></label>
+    </div>
+  </div>
+
+  <main>
+    <!-- Section 1: Wall-to-Wall Poster Hero -->
+    <section class="poster-hero" id="hero" aria-label="Solaris Fest poster hero">
+      <img src="./assets/solaris-hero.webp" alt="Twilight Afrobeats beachfront main stage bathed in vermilion and solar amber light" class="hero-photo">
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-ribbon-wrap" aria-hidden="true">
+        <svg viewBox="0 0 1440 200" preserveAspectRatio="xMidYMid slice" class="hero-ribbon-svg">
+          <defs>
+            <path id="solaris-arc" d="M -80,150 Q 720,10 1520,150"/>
+          </defs>
+          <text class="hero-ribbon-text">
+            <textPath href="#solaris-arc" startOffset="50%" text-anchor="middle">
+              LAGOS BEACHFRONT · LONDON DRUMSHEDS · DEC 18 TO 20 · THREE NIGHTS OF SOUND
+            </textPath>
+          </text>
+        </svg>
+      </div>
+
+      <div class="shell hero-content">
+        <h1 class="hero-title">SOLARIS FEST</h1>
+        <p class="hero-lead">Afrobeats, alté, and nocturnal electronic sound staged across Lagos Beachfront and London Drumsheds, December 18 to 20.</p>
+        <a href="#passes" class="btn-primary">Reserve festival passes</a>
+      </div>
+    </section>
+
+    <!-- Section 2: Scroll-Velocity Kinetic Marquee Band -->
+    <section class="velocity-band" id="velocity-band" aria-hidden="true">
+      <div class="marquee-row">
+        <div class="marquee-track" id="marquee-top">
+          <span>KOFI MENSA</span>
+          <span>ZAINAB BELLO</span>
+          <span>TÉO SOUND</span>
+          <span>NORA ADJEI</span>
+          <span>DARIUS COLE</span>
+          <span>AMINA DIALLO</span>
+          <span>JUNO KALU</span>
+          <span>SORA LABS</span>
+          <span>KOFI MENSA</span>
+          <span>ZAINAB BELLO</span>
+          <span>TÉO SOUND</span>
+          <span>NORA ADJEI</span>
+          <span>DARIUS COLE</span>
+          <span>AMINA DIALLO</span>
+          <span>JUNO KALU</span>
+          <span>SORA LABS</span>
+        </div>
+      </div>
+      <div class="marquee-row is-amber">
+        <div class="marquee-track" id="marquee-bot">
+          <span>MAIN SOLAR STAGE</span>
+          <span>LAGOON SOUND SYSTEM</span>
+          <span>ART PAVILION</span>
+          <span>LAGOS BEACHFRONT</span>
+          <span>LONDON DRUMSHEDS</span>
+          <span>DEC 18 TO 20</span>
+          <span>MAIN SOLAR STAGE</span>
+          <span>LAGOON SOUND SYSTEM</span>
+          <span>ART PAVILION</span>
+          <span>LAGOS BEACHFRONT</span>
+          <span>LONDON DRUMSHEDS</span>
+          <span>DEC 18 TO 20</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive Artist Lineup & Web Audio Sonic Deck -->
+    <section class="lineup-section" id="lineup" aria-label="Festival artists and sound previews">
+      <div class="shell lineup-head">
+        <div>
+          <h2>Sound the lineup</h2>
+          <p>Slide through all eight headline acts and tap Preview sound to trigger a live synthesized groove before locking your schedule.</p>
+        </div>
+        <div class="slider-controls">
+          <span class="slider-counter tabular-val" id="lineup-counter">01 / 08</span>
+          <button type="button" class="pill-btn" id="lineup-prev" aria-label="Slide lineup left">Prev</button>
+          <button type="button" class="pill-btn" id="lineup-next" aria-label="Slide lineup right">Next</button>
+        </div>
+      </div>
+
+      <div class="lineup-viewport" id="lineup-viewport">
+        <div class="lineup-track" id="lineup-track"></div>
+      </div>
+
+      <div class="shell lineup-foot">
+        <span class="lineup-hint" id="audio-status">Drag sideways or use controls to inspect acts</span>
+        <div class="lineup-progress" id="lineup-progress" role="progressbar" aria-label="Lineup slider progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="lineup-thumb" id="lineup-thumb"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: 3-Day Interactive Stage Timetable -->
+    <section class="timetable-section" id="timetable" aria-label="Interactive three-day stage timetable">
+      <div class="shell">
+        <div class="timetable-head">
+          <div>
+            <h2>Build your three-day schedule</h2>
+            <p>Filter by day and stage, then add sets to your itinerary. Overlapping slots flag automatically inside your schedule drawer.</p>
+          </div>
+          <div class="timetable-controls">
+            <div class="day-tabs" role="radiogroup" aria-label="Select festival day">
+              <label class="seg-tab"><input type="radio" name="fest-day" value="fri" checked><span>Fri Dec 18</span></label>
+              <label class="seg-tab"><input type="radio" name="fest-day" value="sat"><span>Sat Dec 19</span></label>
+              <label class="seg-tab"><input type="radio" name="fest-day" value="sun"><span>Sun Dec 20</span></label>
+            </div>
+            <label for="stage-select" class="sr-only">Filter by stage</label>
+            <select id="stage-select" class="stage-select">
+              <option value="all">All stages</option>
+              <option value="Main Solar Stage">Main Solar Stage</option>
+              <option value="Lagoon Sound System">Lagoon Sound System</option>
+              <option value="Art Pavilion">Art Pavilion</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="conflict-banner" id="conflict-banner" role="status" hidden></p>
+        <div class="timetable-list" id="timetable-list"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: Tiered Pass Configurator & Digital Pass Generator -->
+    <section class="passes-section" id="passes" aria-label="Festival passes and digital checkout">
+      <div class="shell">
+        <div class="passes-head">
+          <h2>Reserve festival passes</h2>
+          <p id="edition-venue-copy">Lagos Beachfront edition · Landmark &amp; Oniru shoreline, priced in NGN.</p>
+        </div>
+
+        <div class="passes-grid">
+          <div class="tiers-col" id="tiers-list"></div>
+
+          <form class="checkout-panel" id="pass-form" novalidate>
+            <h3>Pass summary</h3>
+
+            <fieldset class="addon-group">
+              <legend>Optional add-ons</legend>
+              <label class="addon-row">
+                <input type="checkbox" id="addon-shuttle" value="shuttle">
+                <span>Lagoon boat / venue shuttle</span>
+                <strong class="tabular-val" id="addon-shuttle-price">₦35,000</strong>
+              </label>
+              <label class="addon-row">
+                <input type="checkbox" id="addon-vinyl" value="vinyl">
+                <span>Solaris pressing vinyl edition</span>
+                <strong class="tabular-val" id="addon-vinyl-price">₦58,000</strong>
+              </label>
+            </fieldset>
+
+            <div class="promo-row">
+              <label for="promo-input" class="sr-only">Promo code</label>
+              <input type="text" id="promo-input" placeholder="Promo code (SOLARIS15)">
+              <button type="button" class="pill-btn" id="apply-promo">Apply</button>
+            </div>
+            <p class="promo-msg" id="promo-status" aria-live="polite"></p>
+
+            <div class="totals-block">
+              <div class="tot-row"><span>Passes subtotal</span><strong class="tabular-val" id="sum-sub">₦0</strong></div>
+              <div class="tot-row" id="sum-disc-row" hidden><span>Promo discount (15%)</span><strong class="tabular-val" id="sum-disc">-₦0</strong></div>
+              <div class="tot-row"><span>Add-ons</span><strong class="tabular-val" id="sum-addons">₦0</strong></div>
+              <div class="tot-row"><span>Booking fee (5%)</span><strong class="tabular-val" id="sum-fee">₦0</strong></div>
+              <div class="tot-row is-total"><span>Total due</span><strong class="tabular-val" id="sum-total">₦0</strong></div>
+            </div>
+
+            <div class="buyer-fields">
+              <label for="buyer-name" class="sr-only">Full name</label>
+              <input type="text" id="buyer-name" placeholder="Full name for digital pass" required>
+              <label for="buyer-email" class="sr-only">Email address</label>
+              <input type="email" id="buyer-email" placeholder="you@domain.com" required>
+            </div>
+
+            <button type="submit" class="btn-primary full-width">Generate digital pass</button>
+            <p class="form-msg" id="pass-error" aria-live="polite"></p>
+
+            <div class="digital-pass" id="digital-pass" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">SOLARIS FEST</p>
+          <p class="footer-copy">Independent music, live spatial sound, and contemporary visual art connecting Lagos and London every December.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Festival grounds</h3>
+          <p>Oniru Private Beachfront, Victoria Island, Lagos</p>
+          <p>Drumsheds, Meridian Water, London N18</p>
+        </div>
+        <div class="footer-col">
+          <h3>Set time alerts</h3>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" placeholder="you@domain.com" required>
+            <button type="submit" class="btn-light">Join</button>
+          </form>
+          <p class="form-msg is-light" id="newsletter-status" aria-live="polite"></p>
+        </div>
+      </div>
+      <p class="giant-wordmark" id="giant-wordmark" aria-hidden="true">SOLARIS FEST</p>
+    </div>
+  </footer>
+
+  <!-- My Schedule Slide-Over Drawer -->
+  <aside class="drawer" id="schedule-drawer" aria-label="Saved festival schedule" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>My Schedule</h2>
+      <button type="button" class="close-btn" id="close-schedule" aria-label="Close schedule drawer">Close</button>
+    </div>
+    <div class="drawer-body">
+      <div id="schedule-items"></div>
+    </div>
+    <div class="drawer-foot">
+      <button type="button" class="btn-primary full-width" id="copy-schedule">Copy itinerary</button>
+    </div>
+  </aside>
+  <div class="drawer-scrim" id="drawer-scrim" hidden></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
